@@ -61,7 +61,7 @@ for index, row in df.iterrows():
 
     # Build JSON record for person.
     person_record = {'agent_type': 'agent_person'}
-    ev.boolean_values(row, person_record, 'publish', 'publish_person')
+    ev.add_boolean_value(row, person_record, 'publish', 'publish_person')
 
     # Add name components.
     names = []

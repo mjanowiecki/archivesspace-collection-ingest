@@ -93,7 +93,7 @@ for index, row in df.iterrows():
         except KeyError:
             # If JSON error occurs, record here.
             error = post_response['error']
-            item_log = {'error': error, 'subject_name': term}
+            item_log = {'error': error, 'barcode': barcode}
             # Add item log to list of logs
             all_items.append(item_log)
             print('POST to AS failed.')

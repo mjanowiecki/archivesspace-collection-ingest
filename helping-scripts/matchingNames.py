@@ -36,4 +36,5 @@ frame = frame.reindex(sorted(frame.columns), axis=1)
 print(frame.columns)
 print(frame.head)
 dt = datetime.now().strftime('%Y-%m-%d')
-frame.to_csv(filename[:-4]+'-matches_'+dt+'.csv', index=False, quoting=csv.QUOTE_ALL)
+new_filename = filename[:-4]+'-matches_'+dt+'.csv'
+frame.to_csv(new_filename, index=False, quoting=csv.QUOTE_ALL)
