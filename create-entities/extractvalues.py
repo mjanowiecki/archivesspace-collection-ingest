@@ -293,7 +293,7 @@ def add_ref_value(row_name, dict_name, json_field, value_from_csv, repeat):
                 dict_name[json_field] = {'ref': value_from_csv}
             else:
                 new_list = []
-                value_from_csv = value_from_csv.split('|')
+                value_from_csv = value_from_csv.split('||')
                 for item in value_from_csv:
                     new_dict = {'ref': item}
                     new_list.append(new_dict)
