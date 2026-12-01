@@ -165,6 +165,7 @@ single_note_fields = {'content': 'Not controlled - List',
 agent_notes_jsonmodel_types = ['bioghist', 'mandate', 'legal_status',
                                'structure_or_genealogy', 'general_context']
 agent_note_fields = {'content': 'Not controlled',
+                     'label' : 'Not controlled',
                      'publish': boolean_values,
                      'type': agent_notes_jsonmodel_types}
 
